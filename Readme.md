@@ -88,8 +88,10 @@ Blynk IoT dashboard shows LDR values, current, servo angle, and scan times.
 
 5. Blynk IoT Dashboard
 <p align="center"> <img src="images/blynk_dash.png" width="450"> </p>
-6. Project Photos
+
+6. Project Photo
 <p align="center"> <img src="images/project_image1.jpg" width="450"> </p>
+
 7. How It Works
 
 LDR sensors measure the light intensity on both sides of the panel.
